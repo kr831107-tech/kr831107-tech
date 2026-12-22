@@ -9,8 +9,7 @@
 - 💻 **Core Expertise:** C++, Object-Oriented Programming, Data Structures & Algorithms.
 - ⚙️ **Engineering Focus:** Embedded Systems, Control Systems, Microcontrollers, and Industrial Automation.
 - 🧩 **Competitive Coding:** A focus on C++ efficiency and memory optimization.
-- 🗣️ **Languages:** English, German (B2 Level), Hindi (Native).
-- 💼 **Looking for:** *Werkstudent* (Working Student) or *HiWi* (Research Assistant) roles in C++, Robotics, or Software Testing.
+- 🗣️ **Languages:** English, German ( B1 Level), Hindi (Native).
 
 ---
 
